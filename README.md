@@ -37,6 +37,12 @@ A fast-paced action game where recoil is the core movement mechanic.
 
 ---
 
+## 🔐 Security
+
+Found a security issue? Please report it privately as described in [SECURITY.md](SECURITY.md).
+
+---
+
 ## 📌 About
 
 This is one of my early released portfolio projects.  
